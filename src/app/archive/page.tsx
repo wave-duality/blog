@@ -30,6 +30,7 @@ export default function ArchivePage() {
             publishedAt={post.date}
             readingMinutes={post.readingMinutes}
             tokenCount={post.tokenCount}
+            category={post.category}
           />
         ))}
       </section>

@@ -6,6 +6,8 @@ Public site: **https://wave-duality.github.io/blog/**
 
 ## Write a post
 
+Set `category: "technical"` or `category: "non-technical"` in the article header to label it in the homepage and archive. Without a category, paper-style articles default to technical and ordinary posts to non-technical. Listing summaries show up to two lines; the full `excerpt` remains in the Markdown file.
+
 ```sh
 npm run new:post -- "My next post"
 ```

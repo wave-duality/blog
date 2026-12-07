@@ -39,12 +39,26 @@ function articleSections() {
 
 function prefixLocalUrls() {
   return (tree: Root) => {
+    const ids = new Set<string>();
+    const collectIds = (parent: Root | Element) => {
+      for (const node of parent.children) {
+        if (node.type !== "element") continue;
+        if (typeof node.properties.id === "string") ids.add(node.properties.id);
+        collectIds(node);
+      }
+    };
+    collectIds(tree);
     const walk = (parent: Root | Element) => {
       for (const node of parent.children) {
         if (node.type !== "element") continue;
         for (const property of ["href", "src"]) {
           const value = node.properties[property];
-          if (typeof value === "string") node.properties[property] = withBasePath(value);
+          if (typeof value === "string") {
+            // Sanitization prefixes IDs, including the IDs generated for footnotes.
+            const fragment = value.startsWith("#") ? value.slice(1) : null;
+            node.properties[property] = fragment && !ids.has(fragment) && ids.has(`user-content-${fragment}`)
+              ? `#user-content-${fragment}` : withBasePath(value);
+          }
         }
         walk(node);
       }

@@ -12,6 +12,7 @@ export interface Post {
   title: string;
   date: string;
   excerpt: string;
+  category: "technical" | "non-technical";
   content: string;
   paper: boolean;
   author: string;
@@ -68,6 +69,8 @@ export function getPostBySlug(slug: string): Post | null {
     title: text(data.title, slug),
     date,
     excerpt: text(data.excerpt),
+    category: data.category === "technical" || data.category === "non-technical"
+      ? data.category : data.paper === true ? "technical" : "non-technical",
     ...renderArticleMarkdown(content),
     ...calculateReadingStats(content),
     paper: data.paper === true,

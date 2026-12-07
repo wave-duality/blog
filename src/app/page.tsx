@@ -21,7 +21,7 @@ export default function HomePage() {
       <main className="max-w-[680px] mx-auto xl:ml-[420px]">
         <Header
           name="Owen Zhang"
-          bio="19, CS + Math & Yale, Jane Street"
+          bio="20, CS + Math & Yale"
         />
 
         <section className="posts">
@@ -34,6 +34,7 @@ export default function HomePage() {
               publishedAt={post.date}
               readingMinutes={post.readingMinutes}
               tokenCount={post.tokenCount}
+              category={post.category}
             />
           ))}
         </section>
