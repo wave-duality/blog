@@ -3,6 +3,7 @@ import path from "path";
 import matter from "gray-matter";
 import { renderMarkdown, renderArticleMarkdown, type ArticleSection } from "./markdown";
 import { calculateReadingStats } from "./reading-time";
+import { resolveCategory, type PostCategory } from "./categories";
 
 const postsDirectory = path.join(process.cwd(), "content/posts");
 const pagesDirectory = path.join(process.cwd(), "content/pages");
@@ -12,7 +13,7 @@ export interface Post {
   title: string;
   date: string;
   excerpt: string;
-  category: "technical" | "non-technical";
+  category: PostCategory;
   content: string;
   paper: boolean;
   author: string;
@@ -69,8 +70,7 @@ export function getPostBySlug(slug: string): Post | null {
     title: text(data.title, slug),
     date,
     excerpt: text(data.excerpt),
-    category: data.category === "technical" || data.category === "non-technical"
-      ? data.category : data.paper === true ? "technical" : "non-technical",
+    category: resolveCategory(data.category, data.paper === true),
     ...renderArticleMarkdown(content),
     ...calculateReadingStats(content),
     paper: data.paper === true,

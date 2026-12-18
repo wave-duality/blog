@@ -29,6 +29,13 @@
 }
 
 /* Post content styles */
+.post-content hr {
+  width: 4rem;
+  margin: 2.5rem auto;
+  border: 0;
+  border-top: 1px solid #ccc;
+}
+
 .post-content {
   --article-rule: #e7e5e1;
   --article-muted: #6f6d68;

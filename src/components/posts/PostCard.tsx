@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { formatDate } from "@/lib/utils";
 import ReadingTime from "./ReadingTime";
+import { categoryLabels, type PostCategory } from "@/lib/categories";
 
 interface PostCardProps {
   title: string;
@@ -9,7 +10,7 @@ interface PostCardProps {
   publishedAt: Date | string;
   readingMinutes: number;
   tokenCount: number;
-  category: "technical" | "non-technical";
+  category: PostCategory;
 }
 
 export default function PostCard({
@@ -28,7 +29,7 @@ export default function PostCard({
         {formatDate(publishedAt)}
       </time>
       <span className="rounded border border-[#dfe5dc] bg-[#f5f7f3] px-1.5 py-0.5 text-[0.68rem] leading-none tracking-wide text-[#62705b]">
-        {category === "technical" ? "Technical" : "Non-technical"}
+        {categoryLabels[category]}
       </span>
       </div>
       <h2 className="text-[1.15rem] font-medium mb-1 tracking-tight leading-snug">

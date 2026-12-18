@@ -4,7 +4,7 @@ date: "2026-11-28"
 excerpt: "We Can’t All Be One in a Krillion, but Maybe We Can All Be Happy"
 published: true
 paper: false
-category: "non-technical"
+category: "nonfiction"
 author: "Owen Zhang"
 ---
 
