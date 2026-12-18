@@ -11,7 +11,7 @@ export default function ArchivePage() {
   const posts = getAllPosts();
 
   return (
-    <main className="max-w-[680px] mx-auto xl:ml-[420px]">
+    <main className="index-layout">
       <BackLink />
 
       <header className="mb-12">

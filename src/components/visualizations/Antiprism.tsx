@@ -3,7 +3,7 @@
 import { useEffect, useRef } from "react";
 import * as THREE from "three";
 
-export default function Antiprism() {
+export default function Antiprism({ size = 320 }: { size?: number }) {
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -14,7 +14,7 @@ export default function Antiprism() {
     const camera = new THREE.PerspectiveCamera(50, 1, 0.1, 1000);
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
 
-    renderer.setSize(320, 320);
+    renderer.setSize(size, size);
     renderer.setClearColor(0xffffff, 0);
     container.appendChild(renderer.domElement);
 
@@ -145,7 +145,7 @@ export default function Antiprism() {
         container.removeChild(renderer.domElement);
       }
     };
-  }, []);
+  }, [size]);
 
-  return <div ref={containerRef} className="w-[320px] h-[320px] cursor-grab active:cursor-grabbing" />;
+  return <div ref={containerRef} style={{ width: size, height: size }} className="cursor-grab active:cursor-grabbing" />;
 }

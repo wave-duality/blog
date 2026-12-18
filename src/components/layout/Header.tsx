@@ -7,11 +7,16 @@ interface HeaderProps {
 
 export default function Header({ name, bio }: HeaderProps) {
   return (
-    <header className="mb-12">
+    <header className="site-header">
       <h1 className="text-2xl font-semibold mb-2 tracking-tight leading-tight">
         <Link href="/">{name}</Link>
       </h1>
-      <p className="text-[#666] text-[0.95rem] mb-4">{bio}</p>
+      <p className="site-micro mt-3">{bio}</p>
+      <nav aria-label="Main navigation" className="site-nav site-micro">
+        <Link href="/">writing</Link>
+        <Link href="/about">about</Link>
+        <Link href="/archive">archive</Link>
+      </nav>
     </header>
   );
 }

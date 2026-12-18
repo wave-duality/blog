@@ -4,7 +4,7 @@ interface FooterProps {
 
 export default function Footer({ githubUrl }: FooterProps) {
   return (
-    <footer className="mt-14 pt-8 border-t border-[#eee] text-[0.9rem] text-[#666]">
+    <footer className="site-footer site-micro">
       <p>
         <a
           href={githubUrl}
@@ -12,10 +12,10 @@ export default function Footer({ githubUrl }: FooterProps) {
           target="_blank"
           rel="noopener noreferrer"
         >
-          GitHub
+          github ↗
         </a>
       </p>
-      <p className="mt-2 text-[0.8rem] text-[#999]">
+      <p className="text-[#888]">
         Press <kbd className="kbd">/ </kbd> or <kbd className="kbd">⌘K</kbd> to search
       </p>
     </footer>

@@ -17,8 +17,9 @@ export default function HomePage() {
 
   return (
     <>
+      <div className="home-layout">
       <Sidebar />
-      <main className="max-w-[680px] mx-auto xl:ml-[420px]">
+      <main className="index-layout">
         <Header
           name="Owen Zhang"
           bio="20, CS + Math & Yale"
@@ -43,6 +44,7 @@ export default function HomePage() {
           githubUrl="https://github.com/wave-duality"
         />
       </main>
+      </div>
 
       <KeyboardNav />
       <SearchOverlay posts={searchPosts} />

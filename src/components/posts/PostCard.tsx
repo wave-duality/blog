@@ -23,16 +23,16 @@ export default function PostCard({
   category,
 }: PostCardProps) {
   return (
-    <article className="mb-8">
-      <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mb-2">
-      <time className="text-[0.8rem] text-[#999] tabular-nums tracking-wide">
+    <article className="post-list-item">
+      <div className="site-micro flex flex-wrap items-center justify-between gap-2 mb-3">
+      <time className="tabular-nums">
         {formatDate(publishedAt)}
       </time>
-      <span className="rounded border border-[#dfe5dc] bg-[#f5f7f3] px-1.5 py-0.5 text-[0.68rem] leading-none tracking-wide text-[#62705b]">
-        {categoryLabels[category]}
+      <span className="post-category">
+        [{categoryLabels[category].toLowerCase()}]
       </span>
       </div>
-      <h2 className="text-[1.15rem] font-medium mb-1 tracking-tight leading-snug">
+      <h2 className="text-[1.3rem] font-medium mb-2 tracking-tight leading-snug">
         <Link href={`/posts/${slug}`} className="hover:opacity-60 transition-opacity">
           {title}
         </Link>

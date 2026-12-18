@@ -1,14 +1,14 @@
 ---
 title: "The Problem is Not a Shortage of Grasshoppers"
 date: "2026-11-28"
-excerpt: "We Can’t All Be One in a Krillion, but Maybe We Can All Be Happy"
+excerpt: "we can’t all be one in a krillion, but maybe we can all be happy"
 published: true
 paper: false
 category: "nonfiction"
 author: "Owen Zhang"
 ---
 
-*We Can’t All Be One in a Krillion, but Maybe We Can All Be Happy*
+*we can’t all be one in a krillion, but maybe we can all be happy*
 
 There is something very satisfying about being told you’re done for the day. This is not a situation that you can find yourself in very often, as many of the things that we seek or consume are hopelessly continuous: you will never run out of reels to scroll, work to do, and you’ll certainly not achieve your dream *chadlite* physique in one day.
 

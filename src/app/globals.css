@@ -29,6 +29,24 @@
 }
 
 /* Post content styles */
+.home-layout { max-width: 70rem; margin: 1.5rem auto 0; }
+.index-layout { width: 100%; max-width: 46rem; margin-inline: auto; }
+.site-micro { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 0.7rem; line-height: 1.65; color: #777; }
+.site-header { padding-bottom: 2rem; }
+.site-nav { display: flex; gap: 1.4rem; margin-top: 1.25rem; }
+.site-nav a:hover, .site-footer a:hover { color: #222; text-decoration: underline; text-underline-offset: 4px; }
+.post-list-item { padding: 1.75rem 0; border-top: 1px solid #e9e9e6; }
+.post-category { color: #62705b; }
+.site-footer { border-top: 1px solid #e9e9e6; padding-top: 1.4rem; margin-top: 1rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.8rem; }
+@media (min-width: 1280px) {
+  .home-layout { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 5rem; }
+  .home-sidebar { position: sticky; top: 2rem; align-self: start; }
+}
+@media (max-width: 640px) {
+  .home-layout { margin-top: 0.5rem; }
+  .post-list-item { padding-block: 1.4rem; }
+}
+
 .post-content hr {
   width: 4rem;
   margin: 2.5rem auto;
@@ -315,7 +333,7 @@
   margin-bottom: 1rem;
 }
 .article-meta {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: "SF Mono", Menlo, Consolas, monospace;
 }
 .article-meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1.1rem; color: #73716c; font-size: 0.78rem; line-height: 1.5; }
 .article-meta time, .article-meta > div { margin: 0; color: inherit; font-size: inherit; }
@@ -743,8 +761,8 @@
   .article-contents, .article-contents-fallback { display: none !important; }
 }
 
-/* Give the article title the same generous pacing as the margin outline. */
+/* Keep article headers compact and consistent with the writing index. */
 @media screen and (min-width: 64rem) {
-  .article-header { margin-top: 5rem; margin-bottom: 4rem; }
-  .article-header h1 { font-size: 3.5rem; }
+  .article-header { margin-top: 2.5rem; margin-bottom: 2.5rem; }
+  .article-header h1 { font-size: 2.75rem; }
 }
