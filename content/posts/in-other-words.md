@@ -14,17 +14,17 @@ One of the longest-standing traditions at Hollis graduation was the presentation
 
 Hollis really liked to think of itself as a place that produced unusual people. Original people, even. Leaders who pursued their own imaginations of success instead of inheriting aspirations from others. The worst type of student you could be, according to Hollis philosophy, was one who wanted to become a doctor because your dad had a successful practice, or one who ran marathons because you looked up to the likes of Bikila and Kiptum. By senior year, most of us had developed a very precise sense of self, and could speak for paragraphs about what made us different, even when these “differences” were remarkably similar. Thus it should be no surprise that in typical Hollis fashion, it was very difficult for the student body to come to an agreement over such pedantic discussions.
 
-As the editor-in-chief of the Hollis Daily, I took it as my duty to dig through every past edition, and I can confidently report that only one senior in Hollis history had ever won a unanimous senior superlative vote: Clara Weiss, least likely to ever get married.
+As the editor-in-chief of the *Hollis Daily,* I took it as my duty to dig through every past edition, and I can confidently report that only one senior in Hollis history had ever won a unanimous senior superlative vote: Clara Weiss, least likely to ever get married.
 
 ---
 
 Clara and Julian’s wedding invitations arrived in September on thick cardstock, embroidered with roses and lilies along the edges. Neither would be thought of as the most “popular” students in the Class of 2017, but both were generally well-known in the Hollis sense of the word—that is to say, enough classmates, roommates, seminar friends, exes, friends of exes, and club acquaintances had to be invited that the wedding was not particularly intimate.
 
-I was about eighteen months into writing My Time At Hollis when Clara finally announced her engagement. I had been struggling with writer’s block, rewriting the chapter about her over and over again, and perhaps selfishly, my first reaction to this news was that she had just done me and my writing a huge favor. I practically didn’t sleep that night and powered through the manuscript, remarking on the sheer irony of Hollis’ senior superlative results.
+I was about eighteen months into writing *My Time At Hollis* when Clara finally announced her engagement. I had been struggling with writer’s block, rewriting the chapter about her over and over again, and perhaps selfishly, my first reaction to this news was that she had just done me and my writing a huge favor. I practically didn’t sleep that night and powered through the manuscript, remarking on the sheer irony of Hollis’ senior superlative results.
 
 I sent her the chapter the next day, and her only response was:
 
-How about we get through the wedding first :)
+*How about we get through the wedding first :)*
 
 I took that to mean she hadn’t read it yet.
 
@@ -42,7 +42,7 @@ We were standing at the back because Emily had insisted on finishing her drink b
 
 “She looks like she would appear on one of those wedding pamphlets, with her ballgown and all,” Emily chimed. “I mean, she looks stunning. It’s just ironic.”
 
-I made a mental note of the word conventional. I had spent countless evenings trying to describe the photograph Clara had posted of her and Julian's engagement, and Emily had gotten considerably closer in one sentence than I had in three paragraphs.
+I made a mental note of the word *conventional*. I had spent countless evenings trying to describe the photograph Clara had posted of her and Julian's engagement, and Emily had gotten considerably closer in one sentence than I had in three paragraphs.
 
 “She’s read your dumb thing, by the way,” Emily added.
 
@@ -86,7 +86,7 @@ Will’s face began to redden, and I gently glared at Emily, hoping that she wou
 
 “You’re just like everyone else,” Emily retorted.
 
-“And what do you guys want to do?”
+“And what do *you guys* want to do?”
 
 “I honestly have no idea.” I made sure to butt in before Emily.
 
@@ -122,15 +122,15 @@ As we walked back to our dorms, Will seemed to warm up to Emily, and looked cons
 
 “I said I was thinking about it. But I’m not sure. It might just be a pipe dream.”
 
-“Well, if you’re thinking about it at all,” he suggested. “You should go to the Daily general meeting. It’s Monday at 7pm in Sudler. I have some friends who run it. It’s great.”
+“Well, if you’re thinking about it at all,” he suggested. “You should go to the *Daily* general meeting. It’s Monday at 7pm in Sudler. I have some friends who run it. It’s great.”
 
 “Ah, I’m not sure if they’d want me there. I’ve never seriously written in my life.”
 
 ---
 
-My favorite part of working at the Daily was writing profiles.
+My favorite part of working at the *Daily* was writing profiles.
 
-When you try to write a News piece, you have to earn your right to write about it, through dozens of hours of research. When you write an Opinion piece, you have to have an opinion to begin with, and spend the energy to defend it. Even then, some critics are going to go off at you about how you’re not an expert and shouldn’t write about inflation or crypto as a teenager.
+When you try to write a News piece, you have to *earn* your right to write about it, through dozens of hours of research. When you write an Opinion piece, you have to *have* an opinion to begin with, and spend the energy to defend it. Even then, some critics are going to go off at you about how you’re not an expert and shouldn’t write about inflation or crypto as a teenager.
 
 But when you want to publish a Profile piece, all it takes is to sit across from someone else for an hour, ask them enough questions, and arrange their responses in a coherent enough way. You’ve suddenly produced something with unique value. I remember my first ever profile, on the man who had been tuning the pianos in our music rooms for thirty years. I interviewed him and he gave me relatively mundane answers; he liked his job because he got to see our passions bloom over the years, he used to play piano himself, blah blah blah. They were sweet answers, but they just didn’t quite hit the spot.
 
@@ -164,11 +164,11 @@ I wrote a profile of him that October called “The Accidental Writer,” which 
 
 “I feel like that title is not very fitting. If anything, my interest in writing was anything but accidental—”
 
-“No, don’t worry about it, Will. It’s not a literal title, it’s just something we have to do when writing profiles. Readers will eat it up. The Accidental Writer is way more interesting than Will, the Student Who Had Always Dreamed of Becoming a Writer.”
+“No, don’t worry about it, Will. It’s not a literal title, it’s just something we have to do when writing profiles. Readers will eat it up. *The Accidental Writer* is way more interesting than *Will, the Student Who Had Always Dreamed of Becoming a Writer.*”
 
 “Isn’t that a bit reductive?” Will objected. “My capstone project in high school was about political biographies. I was literally obsessed. My mom still keeps all of the short stories I wrote in elementary school in a bin. I’ve always preferred essays to exams. It’s just that I never found a place to write until Hollis.”
 
-“Look.” I smiled. Will didn’t understand the art of crafting a story out of someone’s life. That isn’t to say that I ever lied in my writing—no, that was a huge red line—but there was a reason I was writing the profile and not him. Readers are better at enjoying a seamless character arc than they are at filling in the blanks themselves.
+“Look.” I smiled. Will didn’t understand the art of *crafting* a story out of someone’s life. That isn’t to say that I ever lied in my writing—no, that was a huge red line—but there was a reason I was writing the profile and not him. Readers are better at enjoying a seamless character arc than they are at filling in the blanks themselves.
 
 “I’ll publish it with this title for now, and we’ll see how the readers react. We can change it if you still dislike it after a month.”
 
@@ -222,19 +222,14 @@ Emily looked at me and grinned. I knew exactly what she was thinking. By the end
 
 A few months later, I interviewed Clara for our annual “People of Hollis” issue. She had always been one of the most accomplished friends I had, and recently got nominated for a post-grad fellowship based on her humanitarian work. We spent the better part of the hour talking about her tutoring program and the fellowship. She even brought along a folder with some of the letters her students had written her. When I went through the recording that night to draft, however, I couldn’t help but find my attention drifting back to the last few minutes.
 
-Weiss: I think people spend a lot of time deciding what a good life looks like before they’ve actually lived any of it.
+**Weiss:** I think people spend a lot of time deciding what a good life looks like before they’ve actually lived any of it.  
+**Daily (Me):** Is that why you’re so opposed to marriage?  
+**Weiss:** I am not opposed to marriage.  
+**Daily:** Duly noted.  
+**Weiss:** You’re going to print that in a way that makes it sound like I’m lying.  
+**Daily:** Only with your permission.
 
-Daily (Me): Is that why you’re so opposed to marriage?
-
-Weiss: I am not opposed to marriage.
-
-Daily: Duly noted.
-
-Weiss: You’re going to print that in a way that makes it sound like I’m lying.
-
-Daily: Only with your permission.
-
-The article became one of our most-read profiles that year. It only took about two days before Clara stopped by my Daily desk with some thoughts.
+The article became one of our most-read profiles that year. It only took about two days before Clara stopped by my *Daily* desk with some thoughts.
 
 “My mom called me this morning. She read your profile about me.”
 
@@ -254,7 +249,7 @@ I laughed, expecting her to do the same. She was silent, so I began explaining m
 
 “But readers would rather read about this than—” I caught myself, realizing that my words were harsh. “Look, I’ll take another look tomorrow, is that okay?”
 
-I wasn’t entirely sure what she wanted me to do. I got her permission to use all of the quotes that I included, and they were all things that she actually said. But Clara was a close friend, and I didn’t want to upset her.
+I wasn’t entirely sure what she wanted me to do. I got her permission to use all of the quotes that I included, and they were all things that she actually *said*. But Clara was a close friend, and I didn’t want to upset her.
 
 Just three days later, the article became the most-read piece I’d ever written. I left it as is.
 
@@ -312,7 +307,7 @@ Upon hearing this, Will and Emily became seemingly engrossed in some arts and cr
 
 This upset me more than I expected it to; maybe it was because I had spent over a year working on the draft, or maybe it was because I firmly believed that writers should get to write with complete liberty.
 
-“Well, what part of it do you think was inaccurate? I wrote about your old opinions, I mentioned our dinner where it started, and I even admitted that the Daily article might’ve gone slightly too far.”
+“Well, what part of it do you think was inaccurate? I wrote about your old opinions, I mentioned our dinner where it started, and I even admitted that the *Daily* article might’ve gone slightly too far.”
 
 “The point is that, you didn’t just wrap up the chapter in a neat bow because I happen to be marrying Julian. Had I never gotten married, you would’ve done the same, writing about how I spent my entire life living up to some stupid superlative.”
 
@@ -350,7 +345,7 @@ Eventually, I deleted the ending like she had asked. But just in case there was 
 
 ---
 
-Eleven months after the wedding, I was satisfied enough to publish My Time At Hollis.
+Eleven months after the wedding, I was satisfied enough to publish *My Time At Hollis.*
 
 Later that week, I got a personal phone call from Dean Billings. He had retired by then, but apparently his sense of custodianship for Hollis was more alive than ever.
 
@@ -362,60 +357,47 @@ The book had been on the shelves for just two days. He must’ve read it in one 
 
 “That’s certainly not impossible.”
 
-“We never claimed students would emerge unaffected by each other, or that drawing inspiration from others’ desires was a bad thing. We want you guys to do what you guys want.”
+“We never claimed students would emerge unaffected by each other, or that drawing inspiration from others’ desires was a bad thing. We want you guys to do what *you guys* want.”
 
 “I don’t think I wrote anything to the contrary.”
 
 “You basically implied that Hollis was an imitation machine, practically insinuating that we are defrauding our students.”
 
-“Well, I didn’t use the phrase imitation machine, and I definitely didn’t use the term defraud.”
+“Well, I didn’t use the phrase imitation machine, and I *definitely* didn’t use the term defraud.”
 
 “That’s how I read it.”
 
-My four years at Hollis—my time at Hollis, if you will—were by far the best years of my life. I am forever indebted to Dean Billings and Hollis. I wrote about investment banking recruiting and the Daily and the peculiar way everyone at Hollis seemed to arrive desperate to become so unlike everyone else, only to spend four years studying one another for ways to make that happen. I wrote about Will, and I wrote about Clara (the most edited chapter), and I wrote about the senior superlatives. I wrote about the best days of my life and the times I cried myself to sleep.
+My four years at Hollis—my time at Hollis, if you will—were by far the best years of my life. I am forever indebted to Dean Billings and Hollis. I wrote about investment banking recruiting and the *Daily* and the peculiar way everyone at Hollis seemed to arrive desperate to become so unlike everyone else, only to spend four years studying one another for ways to make that happen. I wrote about Will, and I wrote about Clara (the most edited chapter), and I wrote about the senior superlatives. I wrote about the best days of my life and the times I cried myself to sleep.
 
 The point that Dean Billings missed, quite frankly, is that we are horrible at admitting our desires can come from other people. That sentence appeared verbatim in several reviews, and I came across one magazine that even went so far as to call it a “strikingly original thesis.” After getting off the call with Dean Billings, I couldn’t help but send a screenshot of this to our old group chat.
 
-Will: lmao
-
-Will: crazy glaze
-
-Clara: “strikingly original” is unironically v funny
-
-Me: yea I thought so too
+**Will:** lmao  
+**Will:** crazy glaze  
+**Clara:** “strikingly original” is unironically v funny  
+**Me:** yea I thought so too
 
 I saw Emily’s typing bubble appear and disappear a few times, before finally:
 
-Emily: when do I get my royalties?
+**Emily:** when do I get my royalties?  
+**Me:** what the fuck are you talking about  
+**Emily:** are you deadass how do you not rmbr  
+**Emily:** freshman year? banking mixer??  
+**Me:** what  
+**Emily:** “so you want to do banking because everyone else is doing it”  
+**Will:** OHHHHH  
+**Emily:** anyways that’s literally the thesis of the book I SAID IT FIRST  
+**Me:** wait that is not the thesis of the book  
+**Will:** nah i’m on emily’s side for this one  
+**Clara:** give her 15%
 
-Me: what the fuck are you talking about
-
-Emily: are you deadass how do you not rmbr
-
-Emily: freshman year? banking mixer??
-
-Me: what
-
-Emily: “so you want to do banking because everyone else is doing it”
-
-Will: OHHHHH
-
-Emily: anyways that’s literally the thesis of the book I SAID IT FIRST
-
-Me: wait that is not the thesis of the book
-
-Will: nah i’m on emily’s side for this one
-
-Clara: give her 15%
-
-I reread the magazine review that had me beaming the first time I came across it, and suddenly, with Emily’s voice in my head, it didn’t seem so genuine of a compliment anymore. At least not a compliment that belonged to me.
+I reread the magazine review that had me beaming the first time I came across it, and suddenly, with Emily’s voice in my head, it didn’t seem so genuine of a compliment anymore. At least not a compliment that belonged to *me.*
 
 I tried to reconstruct the events of that night. I didn’t actually remember Emily saying it so clearly, but now that she had written it out, I could remember her voice perfectly. I opened the manuscript on my laptop and searched for the sentence that magazine had praised. I spent the next few hours trying to work my literary magic into the preceding paragraph to credit Emily’s remark, but no version flowed quite as well as the original. The words “my friend Emily said” oddly felt like they stripped away my agency as a writer.
 
 The paperback edition was due to my editor in a week. No writer would ever publish anything if every line had to be perfect, I convinced myself, so I accepted defeat. I opened the acknowledgements section instead. Next to Dean Billings, Hollis, and my team of editors, I added a final line:
 
-Finally, I’d like to thank one of my closest friends at Hollis, Emily.
+*Finally, I’d like to thank one of my closest friends at Hollis, Emily.*
 
 I couldn’t think of what words to put next, so I thought, maybe I should just use hers.
 
-She said it first.
+*She said it first.*
